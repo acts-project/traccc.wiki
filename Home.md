@@ -21,7 +21,7 @@ The readout of segmented silicon detectors is usually a channel identification a
     };
 ```
 
-The first algorithm to be run is to find connected cells per module, also called connected component labelling, for this purpose the `SparseCCL` algorithm has been implemented following [DOI: 10.1109/DASIP48288.2019.9049184]. It is a two pass algorithm that groups connected cells together into clusters. The following figure from the SparseCCL paper shows four clusters on a module:
+The first algorithm to be run is to find connected cells per module, also called connected component labelling, for this purpose the `SparseCCL` algorithm has been implemented following [DOI: 10.1109/DASIP48288.2019.9049184]. It is a two pass algorithm that groups connected cells together into clusters. The following figure from the `SparseCCL` paper shows four clusters on a module:
 
 
 
