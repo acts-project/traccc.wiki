@@ -38,7 +38,10 @@ Running ./seq_exammple tml_detector/trackml-detector.csv tml_pixels 10
 - created 380554 measurements.
 - created 380554 space points.
 ```
-It will create output files with measurements and space points.
+It will create output files with measurements and space points, a nice visual validation is that the created measurements are nicely contained with the dimensions of the TrackML pixel modules:
+
+![local measurements](https://github.com/acts-project/traccc/blob/main/doc/images/tm-pixel-measurements-local.gif)
+
 
 
 
