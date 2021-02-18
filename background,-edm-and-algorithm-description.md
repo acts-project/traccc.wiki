@@ -47,6 +47,17 @@ The following sketch (courtesy of  [Paul Gessinger-Befurt](https://github.com/pa
 
 ### Spacepoint creation
 
+A spacepoint is a 3D representation of a measurement that does not need additional geometric information for further processing
+
+```c++
+    /// A cell definition: maximum two channel identifiers
+    /// and one activiation value;
+    struct spacepoint {
+        point3 global = { 0., 0., 0.};
+        variance3 variance = { 0., 0., 0.};
+    }
+```
+
 For 2D measurements, the space point formation is nothing more than a transformation of the 2D local measurement position into the global 3D space for the global pattern recogntion.
 
 The following sketch (courtesy of  [Paul Gessinger-Befurt](https://github.com/paulgessinger) ) shows the transformation of local clusters to 3D space points:
