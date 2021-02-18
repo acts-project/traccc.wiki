@@ -41,11 +41,21 @@ From connected cells, measurements are created, which describe the local measure
     };
 ```
 
-The following sketch (courtesy of [[Paul Gessinger-Befurt][https://github.com/paulgessinger]]) shows the individual cells and potential below-threshold cells that are used for reconstructing the local position:
+The following sketch (courtesy of  [Paul Gessinger-Befurt](https://github.com/paulgessinger) ) shows the individual cells and potential below-threshold cells that are used for reconstructing the local position:
 
 ![measurement creation](https://github.com/acts-project/traccc/blob/main/doc/images/sketch-measurement-creation.png)
 
 ### Spacepoint creation
+
+The following sketch (courtesy of  [Paul Gessinger-Befurt](https://github.com/paulgessinger) ) shows the transformation of local clusters to 3D space points:
+
+![measurement creation](https://github.com/acts-project/traccc/blob/main/doc/images/sketch-measurement-creation.png)
+
+### Seeding 
+
+Not yet implemented:
+
+![track seeding](https://github.com/acts-project/traccc/blob/main/doc/images/sketch-seeding.png)
 
 
 
