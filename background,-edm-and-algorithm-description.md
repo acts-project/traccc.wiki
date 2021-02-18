@@ -26,6 +26,16 @@ The first algorithm to be run is to find connected cells per module, also called
 
 ### Measurement creation 
 
+From connected cells, measurements are created, which describe the local measurement and variance information on a measurement module
+```c++
+  /// A measurement definition, fix to two-dimensional here
+    struct measurement {
+        point2 local = {0., 0.};
+        variance2 variance = { 0., 0.};
+    };
+```
+
+![measurement creation](https://github.com/acts-project/traccc/blob/main/doc/images/sketch-measurement-creation.png)
 
 ### Spacepoint creation
 
