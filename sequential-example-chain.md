@@ -12,7 +12,33 @@ The program flow is as follows:
      - run spacepoint (sp) formation on output measuremetns of mc 
 -- run seeing (not yet implemented)
 ```
+The algorithmic code is concentrated in the following three lines:
+
+```c++
+            // The algorithmic code part: start
+            auto clusters = cc(cells);
+            auto measurements = mt(clusters);
+            auto spacepoints = sp(measurements);
+            // The algorithmnic code part: end
+```
 
 ### TrackML Pixel detector
 
-The data of the `trackml
+The data of the `trackml` pixel detector and the detector description itself is located in `data/tml_pixels` and `data/tml_detector`, respectively.
+There are 10 events with an average of 200 pile-up interactions.
+
+To execute the full dataset, one needs to run
+
+```sh
+./seq_example tml_detector/trackml-detector.csv tml_pixels 10
+Running ./seq_exammple tml_detector/trackml-detector.csv tml_pixels 10
+==> Statistics ...
+- read    2041344 cells from 38784 modules
+- created 380554 clusters.
+- created 380554 measurements.
+- created 380554 space points.
+```
+It will create output files with measurements and space points.
+
+
+
