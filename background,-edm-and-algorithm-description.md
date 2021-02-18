@@ -47,13 +47,15 @@ The following sketch (courtesy of  [Paul Gessinger-Befurt](https://github.com/pa
 
 ### Spacepoint creation
 
+For 2D measurements, the space point formation is nothing more than a transformation of the 2D local measurement position into the global 3D space for the global pattern recogntion.
+
 The following sketch (courtesy of  [Paul Gessinger-Befurt](https://github.com/paulgessinger) ) shows the transformation of local clusters to 3D space points:
 
-![measurement creation](https://github.com/acts-project/traccc/blob/main/doc/images/sketch-measurement-creation.png)
+![measurement creation](https://github.com/acts-project/traccc/blob/main/doc/images/sketch-sp-formation.png)
 
 ### Seeding 
 
-Not yet implemented:
+Seeding is not yet implemented, but is shown here, again the sketch is courtesy of  [Paul Gessinger-Befurt](https://github.com/paulgessinger).
 
 ![track seeding](https://github.com/acts-project/traccc/blob/main/doc/images/sketch-seeding.png)
 
