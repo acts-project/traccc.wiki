@@ -44,7 +44,7 @@ It will create output files with measurements and space points, a nice visual va
 
 Finally, a visual view of the TrackML pixel barrel in xy:
 
-![pixel spacepoints](https://github.com/acts-project/traccc/blob/main/doc/images/tm-pixel-barrel-sp.png)
+![pixel spacepoints](https://github.com/acts-project/traccc/blob/main/doc/images/tml-pixel-barrrel-sp.png)
 
 
 
